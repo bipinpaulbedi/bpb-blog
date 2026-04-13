@@ -1,18 +1,18 @@
 // Place any global data in this file.
 // You can import this data from anywhere in your site by using the `import` keyword.
 
-export const SITE_TITLE = 'Friedrich Nietzsche';
-export const SITE_DESCRIPTION = 'The academic portfolio of Friedrich Nietzsche.';
+export const SITE_TITLE = 'Bipin Paul Bedi';
+export const SITE_DESCRIPTION = 'scribbling notions.';
 
-export const CV_URL = 'https://shravangoswami.com/resume.pdf';
+export const CV_URL = 'https://bipinpaulbedi.com/resume.pdf';
 
 export const CONTACT = {
-  organization: 'Shravan Goswami',
+  organization: 'ThinkCore Pty Ltd',
   addressLines: [
-    'Creator of Astro Scholar',
+    'aspiring philanthropists, curious entrepreneur, struggling artist, persistent hustler, novice philosopher.',
   ],
   emails: [
-    'contact@shravangoswami.com',
+    'bipinpaulbedi@gmail.com',
   ],
 };
 
@@ -25,29 +25,29 @@ export const SOCIAL_LINKS: ReadonlyArray<{
 }> = [
   {
     label: 'GitHub',
-    href: 'https://github.com/shravanngoswamii/astro-scholar',
+    href: 'https://github.com/bipinpaulbedi/',
     icon: 'github',
   },
   {
     label: 'Email',
-    href: 'mailto:contact@shravangoswami.com',
+    href: 'mailto:bipinpaulbedi@gmail.com',
     icon: 'email',
   },
   {
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/shravangoswami/',
+    href: 'https://www.linkedin.com/in/bipinpaulbedi/',
     icon: 'linkedin',
   },
   {
     label: 'X',
-    href: 'https://x.com/shravangoswamii',
+    href: 'https://x.com/BipinPaulBedi',
     icon: 'twitter',
   },
 ];
 
 export const FOOTER_CREDIT = {
-  designerName: 'Shravan Goswami',
-  designerUrl: 'https://shravangoswami.com',
-  sourceLabel: 'Open Source',
-  sourceUrl: 'https://github.com/shravanngoswamii/astro-scholar',
+  designerName: '',
+  designerUrl: '',
+  sourceLabel: '',
+  sourceUrl: '',
 };
